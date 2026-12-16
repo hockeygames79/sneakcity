@@ -1,5 +1,6 @@
-SneakAway – Lizenzen fremder Programmteile
+SneakCity – Lizenzen fremder Programmteile
 ==========================================
+(SneakCity ist ein Ableger des Spiels SneakAway und benutzt dieselben Dateien.)
 
 Das Spiel benutzt das folgende freie Programm. Seine Lizenz verlangt,
 dass dieser Text mit dem Spiel weitergegeben wird. Ganz unten stehen die
