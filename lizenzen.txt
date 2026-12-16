@@ -1,0 +1,70 @@
+SneakAway – Lizenzen fremder Programmteile
+==========================================
+
+Das Spiel benutzt das folgende freie Programm. Seine Lizenz verlangt,
+dass dieser Text mit dem Spiel weitergegeben wird. Ganz unten stehen die
+freien Bilder (CC0), die als Texturen benutzt werden, und die freien
+3D-Figuren (CC0).
+
+----------------------------------------------------------------------
+three.js 0.187.0 – https://threejs.org
+----------------------------------------------------------------------
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+----------------------------------------------------------------------
+Texturen (Ordner texturen/) – Poly Haven, https://polyhaven.com
+----------------------------------------------------------------------
+Alle Bilder stehen unter CC0 1.0 (gemeinfrei):
+https://creativecommons.org/publicdomain/zero/1.0/
+Heruntergeladen am 14.12.2026 als 1k-JPG, verkleinert und neu gespeichert.
+Zu jedem Bild gibt es eine Normal-Map (_normal) desselben Materials,
+wo im Ordner vorhanden.
+
+dielen.jpg      wood_floor               von Dimitrios Savva    https://polyhaven.com/a/wood_floor
+putz.jpg        painted_plaster_wall     von Amal Kumar         https://polyhaven.com/a/painted_plaster_wall
+fliesen.jpg     floor_tiles_08           von Rob Tuytel         https://polyhaven.com/a/floor_tiles_08
+eiche.jpg       oak_veneer_01            von Jenelle van Heerden https://polyhaven.com/a/oak_veneer_01
+stoff.jpg       cotton_jersey            von colormass, Rico Cilliers https://polyhaven.com/a/cotton_jersey
+rasen.jpg       leafy_grass              von Charlotte Baglioni https://polyhaven.com/a/leafy_grass
+dachziegel.jpg  roof_tiles_14            von Rob Tuytel         https://polyhaven.com/a/roof_tiles_14
+terrasse.jpg    large_square_pattern_01  von Rob Tuytel         https://polyhaven.com/a/large_square_pattern_01
+
+
+----------------------------------------------------------------------
+Figuren (Ordner figuren/) – Quaternius, https://quaternius.com
+----------------------------------------------------------------------
+Alle Dateien stehen unter CC0 1.0 (gemeinfrei):
+https://creativecommons.org/publicdomain/zero/1.0/
+Heruntergeladen am 14.12.2026 von itch.io, umgebaut (nur die gebrauchten
+Teile, kleinere Texturen) und als glTF (JSON) neu gespeichert.
+
+papa.json, mama.json – „Universal Base Characters [Standard]“
+  https://quaternius.itch.io/universal-base-characters
+  (Körper Superhero_Male / Superhero_Female, Haut „Light“,
+  Frisuren Hair_SimpleParted / Hair_Long, Augen, Augenbrauen)
+bewegungen.json – „Universal Animation Library [Standard]“
+  https://quaternius.itch.io/universal-animation-library
+  (Idle_Loop, Walk_Loop, Interact, Sitting_Idle_Loop, Sitting_Enter,
+  Sitting_Exit, Idle_Talking_Loop, Crouch_Idle_Loop)
+Den Schlafanzug malt das Spiel selbst über die Figuren.
