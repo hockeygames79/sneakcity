@@ -51,6 +51,16 @@ rasen.jpg       leafy_grass              von Charlotte Baglioni https://polyhave
 dachziegel.jpg  roof_tiles_14            von Rob Tuytel         https://polyhaven.com/a/roof_tiles_14
 terrasse.jpg    large_square_pattern_01  von Rob Tuytel         https://polyhaven.com/a/large_square_pattern_01
 
+Seit 30.12.2026 (heruntergeladen am 30.12.2026, ebenso verkleinert):
+asphalt.jpg     asphalt_02               von Rob Tuytel https://polyhaven.com/a/asphalt_02
+gehweg.jpg      concrete_pavement_02     von Charlotte Baglioni https://polyhaven.com/a/concrete_pavement_02
+pflaster.jpg    patterned_cobblestone    von Rob Tuytel https://polyhaven.com/a/patterned_cobblestone
+ziegel.jpg      brick_wall_09            von Rob Tuytel, Matterfield https://polyhaven.com/a/brick_wall_09
+beton.jpg       concrete_floor_worn_001  von Dimitrios Savva, Rico Cilliers https://polyhaven.com/a/concrete_floor_worn_001
+betonwand.jpg   concrete_wall_007        von Dario Barresi, Rico Cilliers, Charlotte Baglioni https://polyhaven.com/a/concrete_wall_007
+blech.jpg       corrugated_iron_02       von Jenelle van Heerden, Sergej Majboroda https://polyhaven.com/a/corrugated_iron_02
+rolltor.jpg     painted_metal_shutter    von Dario Barresi, Rico Cilliers, Charlotte Baglioni https://polyhaven.com/a/painted_metal_shutter
+
 
 ----------------------------------------------------------------------
 Figuren (Ordner figuren/) – Quaternius, https://quaternius.com
