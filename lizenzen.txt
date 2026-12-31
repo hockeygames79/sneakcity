@@ -79,3 +79,7 @@ bewegungen.json – „Universal Animation Library [Standard]“
   (Idle_Loop, Walk_Loop, Interact, Sitting_Idle_Loop, Sitting_Enter,
   Sitting_Exit, Idle_Talking_Loop, Crouch_Idle_Loop)
 Den Schlafanzug malt das Spiel selbst über die Figuren.
+
+auto/kombi.json – das Fluchtauto
+  Selbst entworfen (keinem echten Auto nachgebaut) und mit dem
+  freien Werkzeug Sculta 0.6.0 (MIT) als 3D-Modell gerechnet.
